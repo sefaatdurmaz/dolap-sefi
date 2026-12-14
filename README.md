@@ -29,13 +29,13 @@ Evdeki malzemeleri son kullanma tarihleriyle takip eden ve elindekilerle yapıla
 
 ## Canlı Demo
 
-<yayın linkini buraya ekleyin>
+https://dolap-sefi-theta.vercel.app
 
 ## Yapay Zekanın Kullanımı
 
 Bu projede yapay zeka asistanı olarak Claude kullanıldı.
 
-- **Fikir üretme:** Proje fikri (Dolap Şefi) yapay zeka ile birlikte belirlendi.
+
 - **Kurulum:** Vite ile React kurulumu ve Tailwind CSS ayarları adım adım yapay zeka rehberliğinde yapıldı.
 - **Geliştirme:** Ana bileşen, LocalStorage kaydı ve tarif öneri mantığı yapay zeka ile yazıldı.
 - **Hata ayıklama:** Koddaki söz dizimi hatası ve "yağ" kelimesinin "tereyağı" ile yanlış eşleşmesi yapay zeka ile bulunup düzeltildi.
